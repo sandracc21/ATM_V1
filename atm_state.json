@@ -1,0 +1,9 @@
+{
+"totalCash": 180,
+"receiptPaper": 100,
+"inkLevel": 100,
+"banknotes": {
+"TWENTY": 4,
+"FIFTY": 2
+}
+}
